@@ -84,7 +84,7 @@
         html.present { font-size: 21px; }
         html.present .presenter-only { display: block; }
         html.present .participant-only { display: none !important; }
-        html.present #main-content > div { max-width: 50rem; }
+        html.present #main-content > div { max-width: 50rem; padding-left: 2.5rem; padding-right: 2.5rem; }
         html.present input[type=text], html.present textarea { pointer-events: none; }
         #presenter-controls { display: none; }
         html.present #presenter-controls { display: flex; }
@@ -101,7 +101,7 @@
 <body class="blueprint-dot bg-stone-50 text-stone-900 font-sans antialiased">
 
     <!-- APP -->
-    <div id="app-interface" class="h-screen flex-col md:flex-row overflow-hidden w-full">
+    <div id="app-interface" class="h-screen flex flex-col md:flex-row overflow-hidden w-full">
 
         <!-- MOBILE HEADER -->
         <div class="md:hidden bg-stone-50/95 backdrop-blur border-b border-stone-200 z-50 flex-shrink-0 relative">
